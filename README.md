@@ -1,4 +1,4 @@
-![](https://api.murga.cloud/raster/header?title=Ru%C3%A1n%20J.%20Murgatroyd&subtitle=I've%20done%20things%0AI'm%20doing%20things%20right%20now!&badge=https://over.rjm.ie/badge.svg)
+![Ruán J. Murgatroyd](https://api.murga.cloud/raster/header?title=Ru%C3%A1n+J.+Murgatroyd&subtitle=I%27ve+done+things...%0AIn+fact%2C+I%27m+doing+things+right+now%21&align=left&badge=https%3A%2F%2Fover.rjm.ie%2Fbadge.svg)
 # Ruán J. Murgatroyd
 
 Hi, I'm Ruán!
